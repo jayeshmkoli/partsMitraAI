@@ -1,0 +1,69 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# -----------------------
+# IDE
+# -----------------------
+.vscode/
+.idea/
+
+# -----------------------
+# Python Cache
+# -----------------------
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# -----------------------
+# Jupyter
+# -----------------------
+.ipynb_checkpoints/
+
+# -----------------------
+# Uploaded PDFs
+# -----------------------
+uploads/
+*.pdf
+
+# If you want to keep sample PDFs in the repo,
+# remove *.pdf and ignore only uploads/
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
+
+# -----------------------
+# OS Files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Build Files
+# -----------------------
+dist/
+build/
+*.egg-info/
+
+# -----------------------
+# Streamlit
+# -----------------------
+.streamlit/secrets.toml
+
+# -----------------------
+# Model Cache (Optional)
+# -----------------------
+models/
