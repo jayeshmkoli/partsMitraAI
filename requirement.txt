@@ -11,3 +11,14 @@ fastapi
 uvicorn
 pgvector
 streamlit
+transformers
+sentence-transformers
+torch
+streamlit-mic-recorder
+gtts
+SpeechRecognition
+pydub
+streamlit-chat
+streamlit-option-menu
+streamlit-extras
+streamlit-shadcn-ui

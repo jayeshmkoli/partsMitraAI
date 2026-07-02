@@ -2,8 +2,8 @@ import streamlit as st
 from main import get_answer
 
 st.set_page_config(
-    page_title="PartsMitra",
-    page_icon="🚗",
+    page_title="agroOneAi",
+    page_icon="🌿",
     layout="wide"
 )
 
@@ -13,9 +13,9 @@ st.markdown("""
 
 <div class="container mt-4">
     <div class="card shadow-lg p-4">
-        <h1 class="text-center text-primary">🚗 PartsMitra AI Chatbot</h1>
+        <h1 class="text-center text-primary"> 🌿agriOneAI Chatbot</h1>
         <p class="text-center text-secondary">
-            Ask anything about your spare parts catalogue.
+            Ask anything about your spare  Agriculture catalogue.
         </p>
     </div>
 </div>
@@ -29,7 +29,7 @@ for msg in st.session_state.messages:
     with st.chat_message(msg["role"]):
         st.write(msg["content"])
 
-question = st.chat_input("Ask anything about spare parts...")
+question = st.chat_input("Ask anything about Agriculture...")
 
 if question:
 

@@ -6,9 +6,16 @@ from sentence_transformers import SentenceTransformer
 from db import supabase
 
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile"
+    model="llama-3.3-70b-versatile",
+    temperature=0.3
 )
-
+# Language Code -> Language Name
+LANGUAGE_NAMES = {
+    "en": "English",
+    "hi": "Hindi",
+    "mr": "Marathi",
+    "ta": "Tamil"
+}
 embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
 
 prompt = PromptTemplate(
@@ -32,8 +39,8 @@ Question:
 chain = prompt | llm | StrOutputParser()
 
 
-def get_answer(question):
-
+def get_answer(question,language ="en"):
+    selected_language = LANGUAGE_NAMES.get(language, "English")
     query_embedding = embedding_model.encode(question).tolist()
 
     result = supabase.rpc(
